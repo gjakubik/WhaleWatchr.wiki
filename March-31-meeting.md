@@ -4,4 +4,6 @@
 * Roles were updated:
       Ryan moved to the backend team
       Gavin moved to the frontend
+* Advanced feature idea
+     Use SendGrid or some other mailing service like MailChimp to send an email when the request is updated.
 
