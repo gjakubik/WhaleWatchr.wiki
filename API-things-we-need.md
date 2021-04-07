@@ -6,8 +6,8 @@
 		○ Get a specific student /api/students/<id>
 	• POST
 		○ Create new student /api/students/
-		○ Create new parent
-		○ Create new advisor
+		○ Create new parent /api/parents/
+		○ Create new advisor /api/advisor/
 		○ Create student update request
 		○ Create new activity
 	• DELETE
