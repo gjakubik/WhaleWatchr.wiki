@@ -1,11 +1,11 @@
 	
 	• GET
 		○ Get for all activities (unable to be implemented since we don't have any activities for me to work with)
-		○ Get all students of a teacher /advisors/<id>
-		○ Get all students on a bus /buses/<id>
-		○ Get a specific student /students/<id>
+		○ Get all students of a teacher /api/advisors/<id>
+		○ Get all students on a bus /api/buses/<id>
+		○ Get a specific student /api/students/<id>
 	• POST
-		○ Create new student
+		○ Create new student /api/students/
 		○ Create new parent
 		○ Create new advisor
 		○ Create student update request
