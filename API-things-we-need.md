@@ -1,9 +1,9 @@
 	
 	• GET
-		○ Get for all activities
-		○ Get all students of a teacher
-		○ Get all students on a bus
-		○ Get a specific student
+		○ Get for all activities (unable to be implemented since we don't have any activities for me to work with)
+		○ Get all students of a teacher /advisors/<id>
+		○ Get all students on a bus /buses/<id>
+		○ Get a specific student /students/<id>
 	• POST
 		○ Create new student
 		○ Create new parent
