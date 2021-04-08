@@ -12,7 +12,7 @@
 		○ Create new activity (this isn't a model atm, needs further discussion)
 	• DELETE
 		○ Delete student /api/students/<id>
-		○ Delete parent
+		○ Delete parent /api/parents/<id>
 	• PUT
 		○ Update advisor
 		○ Update student(comes from admin view)
