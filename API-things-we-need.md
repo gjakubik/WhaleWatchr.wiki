@@ -1,6 +1,6 @@
 	
 	• GET
-		○ Get for all activities (unable to be implemented since we don't have any activities for me to work with)
+		○ Get for all activity requests /api/updateRequest/
 		○ Get all students of a teacher /api/advisors/<id>
 		○ Get all students on a bus /api/buses/<id>
 		○ Get a specific student /api/students/<id>
