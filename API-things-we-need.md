@@ -8,8 +8,8 @@
 		○ Create new student /api/students/
 		○ Create new parent /api/parents/
 		○ Create new advisor /api/advisor/
-		○ Create student update request
-		○ Create new activity
+		○ Create student update request /api/updateRequest/
+		○ Create new activity (this isn't a model atm, needs further discussion)
 	• DELETE
 		○ Delete student
 		○ Delete parent
