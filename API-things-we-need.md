@@ -15,5 +15,5 @@
 		○ Delete parent /api/parents/<id>
 	• PUT
 		○ Update advisor
-		○ Update student(comes from admin view)
+		○ Update student(comes from admin view) /api/students/<id>
 		○ Update activity
