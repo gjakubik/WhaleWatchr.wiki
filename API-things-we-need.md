@@ -11,7 +11,7 @@
 		○ Create student update request /api/updateRequest/
 		○ Create new activity (this isn't a model atm, needs further discussion)
 	• DELETE
-		○ Delete student
+		○ Delete student /api/students/<id>
 		○ Delete parent
 	• PUT
 		○ Update advisor
