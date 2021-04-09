@@ -4,6 +4,7 @@
 		○ Get all students of a teacher /api/advisors/<id>
 		○ Get all students on a bus /api/buses/<id>
 		○ Get a specific student /api/students/<id>
+		○ Get all information /api/students/
 	• POST
 		○ Create new student /api/students/
 		○ Create new parent /api/parents/
