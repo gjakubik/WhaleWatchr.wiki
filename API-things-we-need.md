@@ -5,12 +5,13 @@
 		○ Get all students on a bus /api/buses/<id>
 		○ Get a specific student /api/students/<id>
 		○ Get all information /api/students/
+		○ Get all ActivityChanges /api/activityChange/
 	• POST
 		○ Create new student /api/students/
 		○ Create new parent /api/parents/
 		○ Create new advisor /api/advisor/
 		○ Create student update request /api/updateRequest/
-		○ Create new activity (this isn't a model atm, needs further discussion)
+		○ Create new ActivityChange /api/activityChange
 	• DELETE
 		○ Delete student /api/students/<id>
 		○ Delete parent /api/parents/<id>
