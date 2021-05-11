@@ -20,6 +20,7 @@
 		○ Delete student /api/students/<id>
 		○ Delete parent /api/parents/<id>
 		○ Delete updateRequest /api/updateRequest/<id>
+		○ Delete activity /api/activityDetail/<id>
 	• PUT
 		○ Update advisor /api/advisor/<id>
 		○ Update student(comes from admin view) /api/students/<id>
