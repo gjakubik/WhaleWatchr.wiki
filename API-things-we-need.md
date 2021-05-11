@@ -15,6 +15,7 @@
 		○ Create new advisor /api/advisor/
 		○ Create student update request /api/updateRequest/
 		○ Create new ActivityChange /api/activityChange/
+		○ Create new ActivityDetail /api/activityDetail/
 	• DELETE
 		○ Delete student /api/students/<id>
 		○ Delete parent /api/parents/<id>
