@@ -26,4 +26,5 @@
 		○ Update student(comes from admin view) /api/students/<id>
 		○ Update activity (not sure how to do this yet)
 		○ Update parent /api/parents/<id>
-
+	• PATCH
+		○ Update student /api/students/<id>
